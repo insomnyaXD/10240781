@@ -43,7 +43,7 @@ class Player(val name: String) {
     }
 
     fun accuracy(): Double {
-        if (shots != 0) return hits * 100.0 / shots
+        if (_shots != 0) return _hits * 100.0 / _shots
         else return 0.0
     }
 
