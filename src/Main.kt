@@ -2,7 +2,7 @@ fun printBothFields(player: Player, enemy: Player) {
     println("=== Поле игрока ${player.name} ===       === Поле игрока ${enemy.name} ===")
     print("   ")
 
-    for (l in 0 .. 1) {
+    for (l in 0 .. 1 ) {
         for (c in 0..9) print("$c ")
         print("           ")
     }
